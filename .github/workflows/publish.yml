@@ -1,0 +1,60 @@
+name: publish-cli
+
+on:
+  workflow_dispatch:
+  push:
+    tags: ["cli-pypi-v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: CLI — test + build
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: cli
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: install
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e ".[dev]"
+      - name: unit tests
+        run: python -m unittest discover -s tests -v
+      - name: build
+        run: python -m build
+      - name: check metadata
+        run: python -m twine check dist/*
+      - name: smoke test the wheel
+        run: |
+          python -m venv /tmp/pomo-venv
+          /tmp/pomo-venv/bin/python -m pip install dist/*.whl
+          POMO_DB=/tmp/pomo-smoke.db /tmp/pomo-venv/bin/pomo status
+          POMO_DB=/tmp/pomo-smoke.db /tmp/pomo-venv/bin/pomo filepath
+      - uses: actions/upload-artifact@v7
+        with:
+          name: pomo-dist
+          path: cli/dist/
+
+  publish:
+    name: CLI — publish to PyPI
+    needs: build
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: pomo-dist
+          path: cli/dist/
+      - name: publish (trusted publishing)
+        uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          packages-dir: cli/dist/
+          skip-existing: true
