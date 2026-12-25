@@ -1,0 +1,391 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2B23FDBC37D2DE0C39A402B9 /* LXGWWenKai-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = BF781A119D6742560BA24B24 /* LXGWWenKai-Medium.ttf */; };
+		43F497B2E74D23FAE5B59FFB /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2641082815A9A071BC7A0C2C /* Cocoa.framework */; };
+		5095A3785129148780DE9359 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E37F5C8F642ADB09DC87F3F3 /* Assets.xcassets */; };
+		66BB1D522A12D895661981EA /* PomoViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54A4D6FC69B96BFD812D48BF /* PomoViews.swift */; };
+		A1B2C3D4E5F60718293A4B5C /* PomoSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1B2C3D4E5F60718293A4B5C /* PomoSync.swift */; };
+		702962748F5BFE22B39962D0 /* PomoModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 043470A17687CC9B55AFB82A /* PomoModels.swift */; };
+		72ADACD4E8D6E41C6E4F9EA8 /* PomoMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F06E27D8A6890E894C1D3D54 /* PomoMacApp.swift */; };
+		73D3C3DC4730AACF2DAC53A8 /* PomoDatabase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 038E5876AB3A9284DDD2C1C7 /* PomoDatabase.swift */; };
+		8B71A24D284A638533899D6B /* PomoViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D9FF45B03A84DAD2B4E3604 /* PomoViewModel.swift */; };
+		C3413F8CC693AB7741AB6B27 /* AppIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = 1D8BB9D87FB1D4531E4EB35E /* AppIcon.icns */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		038E5876AB3A9284DDD2C1C7 /* PomoDatabase.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PomoDatabase.swift; sourceTree = "<group>"; };
+		043470A17687CC9B55AFB82A /* PomoModels.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PomoModels.swift; sourceTree = "<group>"; };
+		117D1150891C2C9DD7E24418 /* PomoMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PomoMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1D8BB9D87FB1D4531E4EB35E /* AppIcon.icns */ = {isa = PBXFileReference; includeInIndex = 1; name = AppIcon.icns; path = Pomo/AppIcon.icns; sourceTree = "<group>"; };
+		2641082815A9A071BC7A0C2C /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk/System/Library/Frameworks/Cocoa.framework; sourceTree = DEVELOPER_DIR; };
+		54A4D6FC69B96BFD812D48BF /* PomoViews.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PomoViews.swift; sourceTree = "<group>"; };
+		B1B2C3D4E5F60718293A4B5C /* PomoSync.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PomoSync.swift; sourceTree = "<group>"; };
+		6D9FF45B03A84DAD2B4E3604 /* PomoViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PomoViewModel.swift; sourceTree = "<group>"; };
+		BF781A119D6742560BA24B24 /* LXGWWenKai-Medium.ttf */ = {isa = PBXFileReference; includeInIndex = 1; path = "LXGWWenKai-Medium.ttf"; sourceTree = "<group>"; };
+		E37F5C8F642ADB09DC87F3F3 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = Pomo/Assets.xcassets; sourceTree = "<group>"; };
+		F06E27D8A6890E894C1D3D54 /* PomoMacApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PomoMacApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		00CEC00EA0BD4620AFA31771 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				43F497B2E74D23FAE5B59FFB /* Cocoa.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0A69D7B9A3E82B6755C13F0D /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				B0763CE96BDA382E2460F30C /* OS X */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		0A8E37757D344FDC5904790F /* PomoKit */ = {
+			isa = PBXGroup;
+			children = (
+				043470A17687CC9B55AFB82A /* PomoModels.swift */,
+				038E5876AB3A9284DDD2C1C7 /* PomoDatabase.swift */,
+				6D9FF45B03A84DAD2B4E3604 /* PomoViewModel.swift */,
+				B1B2C3D4E5F60718293A4B5C /* PomoSync.swift */,
+				54A4D6FC69B96BFD812D48BF /* PomoViews.swift */,
+				2D4D805A4256ED7C8192B801 /* Fonts */,
+			);
+			name = PomoKit;
+			path = PomoKit;
+			sourceTree = "<group>";
+		};
+		2D4D805A4256ED7C8192B801 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				BF781A119D6742560BA24B24 /* LXGWWenKai-Medium.ttf */,
+			);
+			name = Fonts;
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		3DC0BC6D4764CEF6CB8AED64 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				117D1150891C2C9DD7E24418 /* PomoMac.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8B62B24F55577CAA780D4263 = {
+			isa = PBXGroup;
+			children = (
+				3DC0BC6D4764CEF6CB8AED64 /* Products */,
+				0A69D7B9A3E82B6755C13F0D /* Frameworks */,
+				C8090EF63246E74BEBE6861C /* Pomo */,
+				E37F5C8F642ADB09DC87F3F3 /* Assets.xcassets */,
+				1D8BB9D87FB1D4531E4EB35E /* AppIcon.icns */,
+			);
+			sourceTree = "<group>";
+		};
+		9E526EF65EB00DDB1F79E2A7 /* PomoMac */ = {
+			isa = PBXGroup;
+			children = (
+				F06E27D8A6890E894C1D3D54 /* PomoMacApp.swift */,
+			);
+			name = PomoMac;
+			path = PomoMac;
+			sourceTree = "<group>";
+		};
+		B0763CE96BDA382E2460F30C /* OS X */ = {
+			isa = PBXGroup;
+			children = (
+				2641082815A9A071BC7A0C2C /* Cocoa.framework */,
+			);
+			name = "OS X";
+			sourceTree = "<group>";
+		};
+		C8090EF63246E74BEBE6861C /* Pomo */ = {
+			isa = PBXGroup;
+			children = (
+				9E526EF65EB00DDB1F79E2A7 /* PomoMac */,
+				0A8E37757D344FDC5904790F /* PomoKit */,
+			);
+			name = Pomo;
+			path = .;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		767BB1503447244BA08F5ED5 /* PomoMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 60A6E46498972DE0B5A424C3 /* Build configuration list for PBXNativeTarget "PomoMac" */;
+			buildPhases = (
+				18886CAC6C76C1FB573F8B41 /* Sources */,
+				00CEC00EA0BD4620AFA31771 /* Frameworks */,
+				813079CC7231037288F1739B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PomoMac;
+			productName = PomoMac;
+			productReference = 117D1150891C2C9DD7E24418 /* PomoMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D067A23B272D016D56B33B9C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 1337C1D75C4F75ACAD961058 /* Build configuration list for PBXProject "Pomo" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 8B62B24F55577CAA780D4263;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 100;
+			productRefGroup = 3DC0BC6D4764CEF6CB8AED64 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				767BB1503447244BA08F5ED5 /* PomoMac */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		813079CC7231037288F1739B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5095A3785129148780DE9359 /* Assets.xcassets in Resources */,
+				C3413F8CC693AB7741AB6B27 /* AppIcon.icns in Resources */,
+				2B23FDBC37D2DE0C39A402B9 /* LXGWWenKai-Medium.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		18886CAC6C76C1FB573F8B41 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				72ADACD4E8D6E41C6E4F9EA8 /* PomoMacApp.swift in Sources */,
+				702962748F5BFE22B39962D0 /* PomoModels.swift in Sources */,
+				73D3C3DC4730AACF2DAC53A8 /* PomoDatabase.swift in Sources */,
+				8B71A24D284A638533899D6B /* PomoViewModel.swift in Sources */,
+				A1B2C3D4E5F60718293A4B5C /* PomoSync.swift in Sources */,
+				66BB1D522A12D895661981EA /* PomoViews.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		83B0D7B154672CF6A73AF202 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = PomoMac/PomoMac.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PomoMac/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lsqlite3",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.qqiwei.pomo.mac;
+				PRODUCT_NAME = Pomo;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		9E15647EAD153B42CD3BC28D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		D27EC7087F8813D1062D985C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		FA832F60C339CEB890AC1AFD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = PomoMac/PomoMac.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PomoMac/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lsqlite3",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.qqiwei.pomo.mac;
+				PRODUCT_NAME = Pomo;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1337C1D75C4F75ACAD961058 /* Build configuration list for PBXProject "Pomo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D27EC7087F8813D1062D985C /* Debug */,
+				9E15647EAD153B42CD3BC28D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		60A6E46498972DE0B5A424C3 /* Build configuration list for PBXNativeTarget "PomoMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA832F60C339CEB890AC1AFD /* Release */,
+				83B0D7B154672CF6A73AF202 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D067A23B272D016D56B33B9C /* Project object */;
+}
